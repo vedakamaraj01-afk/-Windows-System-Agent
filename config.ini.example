@@ -1,0 +1,13 @@
+[agent]
+# HTTPS endpoint that accepts POST application/json.
+endpoint_url = https://telemetry.example.com/api/v1/system-events
+# Bearer credential. Keep the real value only in the deployed config file.
+api_token = REPLACE_ME
+interval_seconds = 5
+http_timeout_seconds = 10
+verify_tls = true
+collect_active_application = true
+spool_path = %ProgramData%\WindowsSystemAgent\spool.db
+spool_max_events = 10000
+log_path = %ProgramData%\WindowsSystemAgent\agent.log
+log_level = INFO
